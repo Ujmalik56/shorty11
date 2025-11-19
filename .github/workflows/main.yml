@@ -1,0 +1,5 @@
+git clone https://github.com/lydian/shorturl.git shorty
+cd shorty
+git remote remove origin
+git remote add origin https://github.com/ujmalik56/shorty.git
+git push -u origin main
